@@ -12,13 +12,11 @@ Welcome to the `php_launcher` wiki! We'll be able to help you get started with t
 ## What you'll learn
 
 1. Getting Started
-    1. Project setup
-    2. Launching project
-1. File structure
-1. Basic Configurations
-1. Loading Static Files
-1. Requests
-1. Response
-1. Managing Database
-1. Seeding Data
-1. User Authentication
+2. File structure
+3. Basic Configurations
+4. Loading Static Files
+5. Requests
+6. Response
+7. Managing Database
+8. Seeding Data
+9. User Authentication
