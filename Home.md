@@ -11,7 +11,7 @@ Welcome to the `php_launcher` wiki! We'll be able to help you get started with t
 
 ## What you'll learn
 
-1. Getting Started
+1. [Getting Started](https://github.com/hind-sagar-biswas/php_launcher/wiki/Getting-Started)
 2. File structure
 3. Basic Configurations
 4. Loading Static Files
@@ -20,3 +20,4 @@ Welcome to the `php_launcher` wiki! We'll be able to help you get started with t
 7. Managing Database
 8. Seeding Data
 9. User Authentication
+10. ...
